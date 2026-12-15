@@ -1,0 +1,182 @@
+[gd_scene format=3 uid="uid://dcbho1335ooix"]
+
+[ext_resource type="Script" uid="uid://bnxm4hcphehpb" path="res://scripts/main_menu.gd" id="1_fe2o3"]
+[ext_resource type="Texture2D" uid="uid://bs26pftv8tjvn" path="res://assets/textures/Fondo del menú.png" id="2_7suek"]
+[ext_resource type="PackedScene" uid="uid://dq2o5o27aypjv" path="res://scenes/ui/settings_menu.tscn" id="3_1g8jr"]
+[ext_resource type="FontFile" uid="uid://b8pwq8qwnxcdv" path="res://assets/fonts/Fuente.ttf" id="3_m1kxf"]
+[ext_resource type="Texture2D" uid="uid://dcdajibh0ye34" path="res://assets/textures/logo_sinaloa_rush.png" id="3_otr3d"]
+[ext_resource type="FontFile" uid="uid://cr20qlvqpavju" path="res://assets/fonts/Robot Crush.otf" id="4_wb0q5"]
+[ext_resource type="Texture2D" uid="uid://c3fv2w66tgkme" path="res://assets/textures/boton1.png" id="7_8ekit"]
+[ext_resource type="Texture2D" uid="uid://vejoldg0nk0o" path="res://assets/textures/boton1-.png" id="8_n4uci"]
+[ext_resource type="Texture2D" uid="uid://c85xi5wt0am3v" path="res://assets/textures/boton2.png" id="9_otr3d"]
+[ext_resource type="Texture2D" uid="uid://c8wyui1qy05c1" path="res://assets/textures/boton2-.png" id="10_8ekit"]
+[ext_resource type="Texture2D" uid="uid://devoblivqwoy8" path="res://assets/textures/boton3.png" id="11_otr3d"]
+[ext_resource type="Texture2D" uid="uid://b70fm65vc322m" path="res://assets/textures/boton3-.png" id="12_8ekit"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jt1nv"]
+texture = ExtResource("8_n4uci")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_erw67"]
+texture = ExtResource("7_8ekit")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5dct7"]
+texture = ExtResource("10_8ekit")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jbte4"]
+texture = ExtResource("9_otr3d")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e0hcc"]
+texture = ExtResource("12_8ekit")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_otr3d"]
+texture = ExtResource("11_otr3d")
+expand_margin_top = 230.0
+expand_margin_bottom = 230.0
+
+[node name="MainMenu" type="Control" unique_id=204975681]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fe2o3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1129950191]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -163.0
+offset_top = -38.5
+offset_right = 171.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_7suek")
+expand_mode = 1
+
+[node name="logo" type="TextureRect" parent="." unique_id=582074366]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -73.0
+offset_top = -283.0
+offset_right = 87.0
+offset_bottom = -900.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_otr3d")
+expand_mode = 1
+
+[node name="Dim" type="ColorRect" parent="." unique_id=1494205638]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.38924146, 0.1629382, 0.47058824)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=393442051]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.063
+anchor_right = 1.0250001
+anchor_bottom = 0.93100005
+offset_left = 70.04
+offset_top = 633.0
+offset_right = -15.000122
+offset_bottom = -960.52014
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 5
+
+[node name="BestLabel" type="Label" parent="VBoxContainer" unique_id=1297071411]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_wb0q5")
+theme_override_font_sizes/font_size = 70
+text = "Mejor Puntuación: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsMenu" parent="." unique_id=437439687 instance=ExtResource("3_1g8jr")]
+visible = false
+layout_mode = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." unique_id=1953436264]
+clip_contents = true
+layout_mode = 0
+offset_left = 189.0
+offset_top = 1183.0
+offset_right = 894.0
+offset_bottom = 1640.0
+theme_override_constants/separation = 20
+alignment = 2
+
+[node name="PlayButton" type="Button" parent="VBoxContainer2" unique_id=641407132]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_m1kxf")
+theme_override_font_sizes/font_size = 130
+theme_override_styles/normal = SubResource("StyleBoxTexture_jt1nv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_erw67")
+theme_override_styles/hover = SubResource("StyleBoxTexture_erw67")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_erw67")
+theme_override_styles/focus = SubResource("StyleBoxTexture_erw67")
+text = "Jugar"
+expand_icon = true
+
+[node name="SettingsButton" type="Button" parent="VBoxContainer2" unique_id=304597556]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_m1kxf")
+theme_override_font_sizes/font_size = 130
+theme_override_styles/normal = SubResource("StyleBoxTexture_5dct7")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jbte4")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jbte4")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_jbte4")
+theme_override_styles/focus = SubResource("StyleBoxTexture_jbte4")
+text = "Ajustes
+"
+expand_icon = true
+
+[node name="QuitButton" type="Button" parent="VBoxContainer2" unique_id=569071803]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_m1kxf")
+theme_override_font_sizes/font_size = 130
+theme_override_styles/normal = SubResource("StyleBoxTexture_e0hcc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/hover = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/focus = SubResource("StyleBoxTexture_otr3d")
+text = " Salir"
+expand_icon = true

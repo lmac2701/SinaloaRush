@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://gv6jyh0sf05c"]
+
+[ext_resource type="PackedScene" uid="uid://u08agf3pd7pn" path="res://chile/chile.glb" id="1_dfw2w"]
+[ext_resource type="PackedScene" uid="uid://jpbhudcccmey" path="res://chile/aura_chile.tscn" id="2_bs4jr"]
+
+[node name="PowerUp_Chile" type="Node3D" unique_id=686605052]
+
+[node name="chile" parent="." unique_id=923033530 instance=ExtResource("1_dfw2w")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0.016823292, -0.06804499, 0)
+
+[node name="Aura_Chile" parent="." unique_id=160963486 instance=ExtResource("2_bs4jr")]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)

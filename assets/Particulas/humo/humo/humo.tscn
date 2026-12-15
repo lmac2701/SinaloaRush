@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dnqmrkkm3su4j"]
+
+[ext_resource type="Shader" uid="uid://dygpatcm28f7u" path="res://humo/humo.tres" id="1_8fat1"]
+[ext_resource type="Texture2D" uid="uid://dmxjksgkvgtcd" path="res://humo/T_Noise_001R.png" id="2_8fat1"]
+[ext_resource type="ArrayMesh" uid="uid://bjkvdkaqojd33" path="res://humo/humo.obj" id="3_8fat1"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uso1y"]
+render_priority = 0
+shader = ExtResource("1_8fat1")
+shader_parameter/Texture_Scale = Vector2(0.5, 0.5)
+shader_parameter/Disolver_Texture = ExtResource("2_8fat1")
+
+[sub_resource type="Curve" id="Curve_pn4a1"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.64013845, 0.10091746), 0.0, 0.0, 0, 0, Vector2(0.7958478, 0.22935784), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_i725u"]
+texture_mode = 1
+curve = SubResource("Curve_pn4a1")
+
+[sub_resource type="Gradient" id="Gradient_aniai"]
+offsets = PackedFloat32Array(0, 0.29657796, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.6692015, 0.6692015, 0.6692015, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_i725u"]
+gradient = SubResource("Gradient_aniai")
+
+[sub_resource type="Curve" id="Curve_etv3q"]
+_data = [Vector2(0.2283737, 0.21100926), 0.0, 0.0, 0, 0, Vector2(0.7093426, 0.33944958), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_ocnln"]
+curve = SubResource("Curve_etv3q")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_bk7jt"]
+particle_flag_rotate_y = true
+emission_shape = 1
+emission_sphere_radius = 0.5
+angle_min = -179.99998
+angle_max = 180.00002
+spread = 0.0
+initial_velocity_min = 3.0
+initial_velocity_max = 4.0
+gravity = Vector3(0, 0, 0)
+scale_max = 1.1999999
+scale_curve = SubResource("CurveTexture_ocnln")
+color_ramp = SubResource("GradientTexture1D_i725u")
+alpha_curve = SubResource("CurveTexture_i725u")
+
+[node name="VFX_Stylized_Smoke" type="GPUParticles3D" unique_id=1973359045]
+material_override = SubResource("ShaderMaterial_uso1y")
+amount = 20
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_bk7jt")
+draw_pass_1 = ExtResource("3_8fat1")

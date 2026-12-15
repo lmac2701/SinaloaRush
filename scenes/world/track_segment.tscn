@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://d5xmgpkvgl4l"]
+
+[ext_resource type="Script" uid="uid://bel07t3ay7rrf" path="res://scripts/track_segment.gd" id="1_dvtya"]
+[ext_resource type="PackedScene" uid="uid://doxsilavgj2sf" path="res://assets/models/Carretera/Carretera.glb" id="2_ebpyf"]
+[ext_resource type="PackedScene" uid="uid://c14w0mdy016nk" path="res://assets/models/Mazatlán/CarreteraMaza.glb" id="2_ly0uu"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0ayej"]
+size = Vector3(6, 0.2, 40)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tiodu"]
+albedo_color = Color(0.2, 0.2, 0.2, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ayej"]
+size = Vector3(6, 0.2, 40.2)
+
+[node name="TrackSegment" type="Node3D" unique_id=921604062]
+script = ExtResource("1_dvtya")
+road_maza_scene = ExtResource("2_ly0uu")
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=2126664258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -20)
+
+[node name="Carretera2" parent="Ground" unique_id=1359926374 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, 18.4)
+
+[node name="Carretera3" parent="Ground" unique_id=1142338320 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, 15.25)
+
+[node name="Carretera4" parent="Ground" unique_id=1546348563 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, 12.1)
+
+[node name="Carretera5" parent="Ground" unique_id=599639853 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, 8.95)
+
+[node name="Carretera6" parent="Ground" unique_id=112884327 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, 5.8)
+
+[node name="Carretera7" parent="Ground" unique_id=2034070953 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, 2.65)
+
+[node name="Carretera8" parent="Ground" unique_id=674810285 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, -0.5)
+
+[node name="Carretera9" parent="Ground" unique_id=1231927943 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, -3.65)
+
+[node name="Carretera10" parent="Ground" unique_id=2073202054 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, -6.8)
+
+[node name="Carretera11" parent="Ground" unique_id=98935869 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, -9.95)
+
+[node name="Carretera12" parent="Ground" unique_id=667897768 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, -13.1)
+
+[node name="Carretera13" parent="Ground" unique_id=571302615 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, -16.25)
+
+[node name="Carretera14" parent="Ground" unique_id=1022854342 instance=ExtResource("2_ebpyf")]
+transform = Transform3D(-1.4424758e-08, 0, 0.33, 0, 0.33, 0, -0.33, 0, -1.4424758e-08, 0, 0.11, -19.4)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=1218305265]
+mesh = SubResource("BoxMesh_0ayej")
+surface_material_override/0 = SubResource("StandardMaterial3D_tiodu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=1668246134]
+shape = SubResource("BoxShape3D_0ayej")

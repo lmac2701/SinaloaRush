@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://dx7gaifk030md"]
+
+[ext_resource type="PackedScene" uid="uid://8kknmla527sj" path="res://assets/models/player/PirataRunning.fbx" id="1_8afob"]
+[ext_resource type="Animation" uid="uid://cocfsjtbndl85" path="res://assets/models/player/PirataDrive.anim" id="2_75vfm"]
+[ext_resource type="Animation" uid="uid://ccynivfduq2cy" path="res://assets/models/player/PirataJump.anim" id="2_gmlin"]
+[ext_resource type="Animation" uid="uid://drqyme6sefai4" path="res://assets/models/player/PirataHit.anim" id="2_p47bc"]
+[ext_resource type="Animation" uid="uid://ck2v5puhpw4dp" path="res://assets/models/player/PirataSlide.anim" id="3_lvxji"]
+[ext_resource type="Animation" uid="uid://b5vmn7c8pypdx" path="res://assets/models/player/PirataLose.anim" id="3_p47bc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0ayej"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5gtgg"]
+_data = {
+&"PirataDrive": ExtResource("2_75vfm")
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qek5x"]
+_data = {
+&"PirataHit": ExtResource("2_p47bc")
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_p47bc"]
+_data = {
+&"PirataJump": ExtResource("2_gmlin")
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0owmy"]
+_data = {
+&"PirataLose": ExtResource("3_p47bc")
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_75vfm"]
+_data = {
+&"PirataSlide": ExtResource("3_lvxji")
+}
+
+[node name="player" type="CharacterBody3D" unique_id=64403835 groups=["player"]]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1213418558]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_0ayej")
+
+[node name="Visual" type="Node3D" parent="." unique_id=573061953]
+
+[node name="PirataRunning" parent="Visual" unique_id=176433062 instance=ExtResource("1_8afob")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" parent="Visual/PirataRunning" index="0" unique_id=447733229]
+bones/0/position = Vector3(-0.0074945856, 0.5148163, -0.0007004738)
+bones/0/rotation = Quaternion(-0.15455121, -0.052139044, -0.040874124, 0.98576105)
+bones/1/rotation = Quaternion(0.06025209, 0.008970001, 0.016143162, 0.9980124)
+bones/2/rotation = Quaternion(0.047610864, -0.0012962417, 0.021842806, 0.9986263)
+bones/3/rotation = Quaternion(0.10689623, -0.0013401521, 0.022115594, 0.9940233)
+bones/4/rotation = Quaternion(-0.037087828, 0.007260198, -0.008423651, 0.9992502)
+bones/5/rotation = Quaternion(-0.10577245, 0.021957757, 0.030397512, 0.9936831)
+bones/7/rotation = Quaternion(-0.4419527, -0.56163365, 0.5817171, -0.38839495)
+bones/8/rotation = Quaternion(0.3609213, -0.037981316, 0.4814633, 0.797801)
+bones/9/rotation = Quaternion(-8.137432e-08, -2.6077036e-08, 0.6412409, 0.7673397)
+bones/10/rotation = Quaternion(-0.2697001, -0.08580311, -0.0012843554, 0.9591131)
+bones/11/rotation = Quaternion(0.41079396, 0.23298965, 0.37739223, 0.79657966)
+bones/12/rotation = Quaternion(0.14968173, -0.11971833, -0.5758236, 0.7947894)
+bones/13/rotation = Quaternion(0.061068743, -0.07579268, -0.2788208, 0.95539784)
+bones/15/rotation = Quaternion(0.6603393, -0.00022338034, -0.07969466, 0.7467267)
+bones/16/rotation = Quaternion(0.63001174, 1.03143975e-07, -0.07579358, 0.7728781)
+bones/17/rotation = Quaternion(0.33457553, -4.33065e-08, -0.040251058, 0.94150895)
+bones/19/rotation = Quaternion(0.66023517, -0.00022336844, -0.079682074, 0.7468201)
+bones/20/rotation = Quaternion(0.6301197, 8.8475645e-09, -0.0758065, 0.7727889)
+bones/21/rotation = Quaternion(0.3345755, 5.7043508e-08, -0.040251117, 0.941509)
+bones/23/rotation = Quaternion(0.66033936, -0.00022338156, -0.079694666, 0.7467267)
+bones/24/rotation = Quaternion(0.63001174, 1.0291113e-07, -0.07579357, 0.77287805)
+bones/25/rotation = Quaternion(0.33457556, -4.3306503e-08, -0.040251058, 0.941509)
+bones/27/rotation = Quaternion(0.6566133, 0.023489745, -0.106060125, 0.7463636)
+bones/28/rotation = Quaternion(0.63304156, 0.022622883, -0.04840501, 0.7722717)
+bones/29/rotation = Quaternion(0.33457544, 4.9360104e-08, -0.040251028, 0.94150907)
+bones/31/rotation = Quaternion(0.51464057, -0.5213145, 0.5139825, 0.4463165)
+bones/32/rotation = Quaternion(0.21886632, 0.09657619, -0.43917286, 0.86596644)
+bones/33/rotation = Quaternion(-4.1211035e-08, 6.332995e-08, -0.67760867, 0.7354228)
+bones/34/rotation = Quaternion(-0.20341134, 0.017252306, -0.02806908, 0.9785389)
+bones/35/rotation = Quaternion(0.45616007, -0.08821872, -0.28574124, 0.8381453)
+bones/36/rotation = Quaternion(-0.048765242, 0.19957499, 0.5613852, 0.80164725)
+bones/37/rotation = Quaternion(-0.048428804, 0.09850355, 0.25887993, 0.95965254)
+bones/39/rotation = Quaternion(0.65416604, 0.00022217433, 0.07972268, 0.75213766)
+bones/40/rotation = Quaternion(0.5413522, 5.122274e-09, 0.06576286, 0.8382202)
+bones/41/rotation = Quaternion(0.28233597, -1.094304e-08, 0.034298018, 0.9587023)
+bones/43/rotation = Quaternion(0.6541661, 0.00022217419, 0.07972267, 0.75213766)
+bones/44/rotation = Quaternion(0.5413522, 6.0535967e-09, 0.06576288, 0.83822024)
+bones/45/rotation = Quaternion(0.28233597, -1.07102105e-08, 0.034298018, 0.9587023)
+bones/47/rotation = Quaternion(0.6541661, 0.00022217428, 0.07972267, 0.75213766)
+bones/48/rotation = Quaternion(0.5413522, 5.3551052e-09, 0.06576287, 0.83822024)
+bones/49/rotation = Quaternion(0.28233597, -1.1175873e-08, 0.034298014, 0.9587023)
+bones/51/rotation = Quaternion(0.65416604, 0.0002221798, 0.07972267, 0.75213766)
+bones/52/rotation = Quaternion(0.54135215, 4.656613e-09, 0.06576286, 0.8382202)
+bones/53/rotation = Quaternion(0.282336, -1.071021e-08, 0.034298014, 0.95870227)
+bones/55/rotation = Quaternion(0.06987184, 0.6025283, 0.7910078, -0.07990225)
+bones/56/rotation = Quaternion(-0.75959736, -0.05595549, 0.064230606, 0.6447909)
+bones/57/rotation = Quaternion(0.46569514, -0.023001978, 0.085506864, 0.88050425)
+bones/58/rotation = Quaternion(0.36269203, -0.010661824, -0.007903667, 0.93181455)
+bones/60/rotation = Quaternion(-0.04836329, 0.5725373, 0.8178026, 0.032574832)
+bones/61/rotation = Quaternion(-0.4040558, 0.0039563263, -0.0023098944, 0.914723)
+bones/62/rotation = Quaternion(0.07107585, 0.055851415, 0.08176476, 0.9925439)
+bones/63/rotation = Quaternion(0.6228831, -0.047932558, 0.011698486, 0.78075755)
+
+[node name="AnimationPlayer" parent="Visual/PirataRunning" index="1" unique_id=1970186908]
+libraries/drive = SubResource("AnimationLibrary_5gtgg")
+libraries/hit = SubResource("AnimationLibrary_qek5x")
+libraries/jump = SubResource("AnimationLibrary_p47bc")
+libraries/lose = SubResource("AnimationLibrary_0owmy")
+libraries/slide = SubResource("AnimationLibrary_75vfm")
+
+[editable path="Visual/PirataRunning"]

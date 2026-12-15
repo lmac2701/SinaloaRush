@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dxs7w8f8ldnrx"]
+
+[ext_resource type="Script" uid="uid://bcxo3ghppuuyk" path="res://scripts/obstacle.gd" id="1_u6v22"]
+
+[node name="Obstacle" type="Area3D" unique_id=1211187476]
+script = ExtResource("1_u6v22")

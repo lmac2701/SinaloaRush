@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://dq2o5o27aypjv"]
+
+[ext_resource type="Script" uid="uid://w5r1lw48ochl" path="res://scripts/settings_menu.gd" id="1_qwcqe"]
+[ext_resource type="FontFile" uid="uid://b8pwq8qwnxcdv" path="res://assets/fonts/Fuente.ttf" id="2_mhswj"]
+[ext_resource type="Texture2D" uid="uid://u2ak51g53njo" path="res://assets/textures/Fondo y botones de menú.png" id="2_yu862"]
+[ext_resource type="Texture2D" uid="uid://b70fm65vc322m" path="res://assets/textures/boton3-.png" id="4_yu862"]
+[ext_resource type="Texture2D" uid="uid://devoblivqwoy8" path="res://assets/textures/boton3.png" id="5_ywggk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h271e"]
+texture = ExtResource("4_yu862")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5fj0j"]
+texture = ExtResource("5_ywggk")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[node name="SettingsMenu" type="Control" unique_id=437439687]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qwcqe")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=148674377]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.8509804)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1967806008]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.067
+anchor_bottom = 0.90900004
+offset_left = -219.0
+offset_top = 218.0
+offset_right = 2021.9735
+offset_bottom = 2006.0535
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("2_yu862")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=102416557]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 30
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=1182968418]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_mhswj")
+theme_override_font_sizes/font_size = 400
+text = "AJUSTES"
+horizontal_alignment = 1
+
+[node name="MasterLabel" type="Label" parent="VBoxContainer" unique_id=1625481826]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9882353, 1, 0.99607843, 1)
+theme_override_fonts/font = ExtResource("2_mhswj")
+theme_override_font_sizes/font_size = 100
+text = "Volumen General"
+horizontal_alignment = 1
+
+[node name="MasterSlider" type="HSlider" parent="VBoxContainer" unique_id=930158125]
+custom_minimum_size = Vector2(700, 70)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="MusicLabel" type="Label" parent="VBoxContainer" unique_id=668966709]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9882353, 1, 0.99607843, 1)
+theme_override_fonts/font = ExtResource("2_mhswj")
+theme_override_font_sizes/font_size = 100
+text = "Musica"
+horizontal_alignment = 1
+
+[node name="MusicSlider" type="HSlider" parent="VBoxContainer" unique_id=1921171794]
+custom_minimum_size = Vector2(700, 70)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="SfxLabel" type="Label" parent="VBoxContainer" unique_id=1858864380]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9882923, 0.9997384, 0.9957152, 1)
+theme_override_fonts/font = ExtResource("2_mhswj")
+theme_override_font_sizes/font_size = 100
+text = "Efectos de Sonido"
+horizontal_alignment = 1
+
+[node name="SfxSlider" type="HSlider" parent="VBoxContainer" unique_id=633329777]
+custom_minimum_size = Vector2(700, 70)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="BackButton" type="Button" parent="VBoxContainer" unique_id=674487235]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_mhswj")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/normal = SubResource("StyleBoxTexture_h271e")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_5fj0j")
+theme_override_styles/hover = SubResource("StyleBoxTexture_5fj0j")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_5fj0j")
+theme_override_styles/focus = SubResource("StyleBoxTexture_5fj0j")
+text = "Salir"
+expand_icon = true

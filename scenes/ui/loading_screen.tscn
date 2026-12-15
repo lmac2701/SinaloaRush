@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://bfn531bhdmi35"]
+
+[ext_resource type="Script" uid="uid://d1kxuyc2vb0xa" path="res://scripts/loading_screen.gd" id="1_rqdcv"]
+[ext_resource type="Texture2D" uid="uid://b3qfog47qc4pl" path="res://assets/textures/PirataFondo.jpeg" id="2_5fj0j"]
+[ext_resource type="FontFile" uid="uid://b8pwq8qwnxcdv" path="res://assets/fonts/Fuente.ttf" id="2_q4fso"]
+
+[node name="LoadingScreen" type="Control" unique_id=130514136]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rqdcv")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1094548167]
+visible = false
+layout_mode = 0
+offset_right = 1085.0
+offset_bottom = 1926.0
+texture = ExtResource("2_5fj0j")
+
+[node name="Background" type="ColorRect" parent="." unique_id=551393269]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.99600005
+anchor_bottom = 0.99700004
+offset_right = 0.3199463
+offset_bottom = 0.7598877
+color = Color(0.27450982, 0.64705884, 0.27450982, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1400642111]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -177.0
+offset_right = 200.0
+offset_bottom = 65.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 120
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=234143018]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_q4fso")
+theme_override_font_sizes/font_size = 100
+text = "Cargando"
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="VBoxContainer" unique_id=1152140571]
+custom_minimum_size = Vector2(400, 30)
+layout_mode = 2
+show_percentage = false

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://2sjxpugdg7ao"]
+
+[ext_resource type="Script" uid="uid://dndeq4ou6bnek" path="res://scripts/chef.gd" id="1_agk3o"]
+[ext_resource type="PackedScene" uid="uid://b5vmfheawif0i" path="res://assets/models/sushero/sushero.glb" id="2_w2aun"]
+
+[node name="Chef" type="Node3D" unique_id=235818177]
+script = ExtResource("1_agk3o")
+
+[node name="sushero" parent="." unique_id=1410980979 instance=ExtResource("2_w2aun")]
+transform = Transform3D(-1.9, 0, -1.6610328e-07, 0, 1.9, 0, 1.6610328e-07, 0, -1.9, 0, 0, 0)
+
+[node name="GeneralSkeleton" parent="sushero/Armature" parent_id_path=PackedInt32Array(1410980979, 990597722) index="0" unique_id=682257215]
+bones/0/position = Vector3(0.0025174287, 0.5096629, 0.008109812)
+bones/0/rotation = Quaternion(0.06830683, -0.05441103, -0.026076475, 0.99583817)
+bones/1/rotation = Quaternion(0.02133228, 0.47835657, 0.8776417, -0.021564588)
+bones/2/rotation = Quaternion(-0.05520661, 0.45844242, -0.87608427, 0.13877796)
+bones/3/rotation = Quaternion(0.10789656, 0.7662674, -0.6300718, -0.064822674)
+bones/4/rotation = Quaternion(7.375698e-08, 1, -1.1920929e-07, -1.0536713e-08)
+bones/6/rotation = Quaternion(-0.041360836, 0.039824005, 0.99294066, -0.103789195)
+bones/7/rotation = Quaternion(0.021906069, 0.9321658, -0.36036018, 0.026971828)
+bones/8/rotation = Quaternion(-0.028153453, 0.52215284, -0.8416296, 0.13499342)
+bones/9/rotation = Quaternion(-4.1883436e-07, 0.9629928, 0.2695272, -1.6068488e-07)
+bones/11/rotation = Quaternion(0.116482, 0.12638061, 0.016818158, 0.98497576)
+bones/12/rotation = Quaternion(-0.029622562, 0.015849678, 0.011286923, 0.9993718)
+bones/13/rotation = Quaternion(-0.029252216, 0.015847346, 0.010189405, 0.99939454)
+bones/14/rotation = Quaternion(0.46455884, 0.507076, 0.5618321, -0.4597865)
+bones/15/rotation = Quaternion(-0.26285103, 0.75826925, -0.41105473, -0.43240166)
+bones/16/rotation = Quaternion(0.44228655, -0.5988599, 0.38990784, 0.5419607)
+bones/17/rotation = Quaternion(-0.06953452, 0.6459042, -0.07519812, 0.75651705)
+bones/18/rotation = Quaternion(0.04955227, 0.009324311, -0.03478756, 0.998122)
+bones/19/rotation = Quaternion(0.11102347, 0.008808225, 0.054223567, 0.99229836)
+bones/20/rotation = Quaternion(0.017445324, -0.012522591, 0.17000714, 0.9852088)
+bones/22/rotation = Quaternion(0.03881254, -0.020623911, -0.027486203, 0.99865556)
+bones/23/rotation = Quaternion(-0.17151317, -0.057675913, 0.0075673554, 0.983463)
+bones/25/rotation = Quaternion(0.4863575, -0.49878174, -0.5412651, -0.470856)
+bones/26/rotation = Quaternion(-0.12336926, 0.9124972, -0.38152516, -0.08103887)
+bones/27/rotation = Quaternion(0.5332723, 0.52199924, -0.48828942, 0.45244983)
+bones/28/rotation = Quaternion(-0.17306939, -0.5932051, -0.10424641, 0.77928656)
+bones/29/rotation = Quaternion(0.04599449, -0.0031901896, -0.026943356, 0.9985732)
+bones/30/rotation = Quaternion(0.13470852, -0.007844908, 0.009410379, 0.99080956)
+bones/31/rotation = Quaternion(0.0053053643, -0.0009998678, 0.01336558, 0.9998961)
+
+[node name="AnimationPlayer" parent="sushero" index="1" unique_id=494321815]
+autoplay = &"mixamo_com"
+
+[editable path="sushero"]

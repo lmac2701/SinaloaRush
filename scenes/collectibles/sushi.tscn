@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cpq3geg62fxwe"]
+
+[ext_resource type="Script" uid="uid://c2w7n0v5pd20o" path="res://scripts/sushi.gd" id="1_63v4r"]
+[ext_resource type="PackedScene" uid="uid://buc3lrkoycufg" path="res://assets/models/Coleccionables/Sushi.glb" id="2_qsm3f"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_0ayej"]
+
+[node name="Sushi" type="Area3D" unique_id=1969647900]
+script = ExtResource("1_63v4r")
+
+[node name="Sushi" parent="." unique_id=1180077874 instance=ExtResource("2_qsm3f")]
+transform = Transform3D(0.5, 0, 0, 0, -2.1855694e-08, -0.5, 0, 0.5, -2.1855694e-08, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=559991996]
+shape = SubResource("SphereShape3D_0ayej")

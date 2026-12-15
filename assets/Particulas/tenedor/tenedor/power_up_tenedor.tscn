@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bwhw0cj0ycu3d"]
+
+[ext_resource type="PackedScene" uid="uid://cu0sevpamqano" path="res://assets/Particulas/tenedor/tenedor/Tenedor.glb" id="1_idw74"]
+[ext_resource type="PackedScene" uid="uid://dejaxc4ye21jk" path="res://assets/Particulas/tenedor/tenedor/aura_tenedor.tscn" id="2_6utop"]
+
+[node name="PowerUp_Tenedor" type="Node3D" unique_id=1750007474]
+
+[node name="Tenedor" parent="." unique_id=1755826925 instance=ExtResource("1_idw74")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.30169183, 0)
+
+[node name="Aura_Tenedor" parent="." unique_id=832354870 instance=ExtResource("2_6utop")]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)

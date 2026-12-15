@@ -1,0 +1,360 @@
+[gd_scene format=3 uid="uid://bsbsbrql2x45f"]
+
+[ext_resource type="Script" uid="uid://dkctc8eitw4lm" path="res://scripts/hud.gd" id="1_0mwgc"]
+[ext_resource type="FontFile" uid="uid://cr20qlvqpavju" path="res://assets/fonts/Robot Crush.otf" id="2_8qguk"]
+[ext_resource type="FontFile" uid="uid://b8pwq8qwnxcdv" path="res://assets/fonts/Fuente.ttf" id="2_bo48s"]
+[ext_resource type="PackedScene" uid="uid://dq2o5o27aypjv" path="res://scenes/ui/settings_menu.tscn" id="2_hqnrr"]
+[ext_resource type="Texture2D" uid="uid://qyh2tv6pdhiw" path="res://assets/textures/icono_sushi.png" id="2_mj13f"]
+[ext_resource type="Texture2D" uid="uid://otcrp3df7lxj" path="res://assets/textures/panel.png" id="4_erw67"]
+[ext_resource type="Texture2D" uid="uid://olapvr7eltjj" path="res://assets/textures/hub.png" id="5_136eg"]
+[ext_resource type="Texture2D" uid="uid://i0bb0cxcgup6" path="res://assets/textures/menu (2).png" id="5_gonto"]
+[ext_resource type="Texture2D" uid="uid://seq5aso11g0r" path="res://assets/textures/botonReiniciar.png" id="7_cwdlq"]
+[ext_resource type="Texture2D" uid="uid://dlpxr8jo3dyeu" path="res://assets/textures/botonReiniciar-.png" id="7_o6xly"]
+[ext_resource type="Texture2D" uid="uid://ci2cawn51c6xk" path="res://assets/textures/botonesajustes.png" id="9_4d46k"]
+[ext_resource type="Texture2D" uid="uid://bixskyhqjjm3y" path="res://assets/textures/Botones sin texto (5).png" id="10_gonto"]
+[ext_resource type="Texture2D" uid="uid://c8wyui1qy05c1" path="res://assets/textures/boton2-.png" id="12_cwdlq"]
+[ext_resource type="Texture2D" uid="uid://c85xi5wt0am3v" path="res://assets/textures/boton2.png" id="13_o6xly"]
+[ext_resource type="Texture2D" uid="uid://q4i4olfpdnbr" path="res://assets/textures/Botones sin texto (3).png" id="14_we3sy"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_el1dq"]
+texture = ExtResource("7_o6xly")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gmc6u"]
+texture = ExtResource("7_cwdlq")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1e6lo"]
+texture = ExtResource("7_cwdlq")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4mi7y"]
+texture = ExtResource("7_cwdlq")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pkwgd"]
+texture = ExtResource("7_cwdlq")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_we3sy"]
+texture = ExtResource("14_we3sy")
+expand_margin_top = 250.0
+expand_margin_bottom = 250.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_otr3d"]
+texture = ExtResource("10_gonto")
+expand_margin_top = 300.0
+expand_margin_bottom = 300.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8ekit"]
+texture = ExtResource("9_4d46k")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_27rlx"]
+texture = ExtResource("4_erw67")
+expand_margin_top = 300.0
+expand_margin_bottom = 300.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7yoph"]
+texture = ExtResource("7_o6xly")
+expand_margin_top = 300.0
+expand_margin_bottom = 300.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qmm8d"]
+texture = ExtResource("7_cwdlq")
+expand_margin_top = 300.0
+expand_margin_bottom = 300.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t0png"]
+texture = ExtResource("12_cwdlq")
+expand_margin_top = 300.0
+expand_margin_bottom = 300.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b6swc"]
+texture = ExtResource("13_o6xly")
+expand_margin_top = 300.0
+expand_margin_bottom = 300.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vuvg6"]
+texture = ExtResource("14_we3sy")
+expand_margin_top = 300.0
+expand_margin_bottom = 300.0
+
+[node name="HUD" type="CanvasLayer" unique_id=208792864]
+process_mode = 3
+script = ExtResource("1_0mwgc")
+sushi_icon = ExtResource("2_mj13f")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1135175547]
+offset_left = 21.0
+offset_top = -130.0
+offset_right = 259.0
+offset_bottom = 280.0
+texture = ExtResource("4_erw67")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1845845607]
+offset_left = 16.0
+offset_top = -69.0
+offset_right = 549.0
+offset_bottom = 436.0
+texture = ExtResource("4_erw67")
+expand_mode = 1
+
+[node name="SushiLabel" type="Label" parent="." unique_id=1725677185]
+offset_left = 126.0
+offset_top = 39.0
+offset_right = 166.0
+offset_bottom = 109.0
+theme_override_fonts/font = ExtResource("2_8qguk")
+theme_override_font_sizes/font_size = 64
+
+[node name="GameOverBackground" type="TextureRect" parent="." unique_id=1072218528]
+anchors_preset = -1
+offset_left = -139.0
+offset_top = 312.0
+offset_right = 1222.0
+offset_bottom = 1754.0
+texture = ExtResource("5_gonto")
+expand_mode = 1
+
+[node name="GameOverPanel" type="VBoxContainer" parent="." unique_id=1664111550]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 40
+
+[node name="Label" type="Label" parent="GameOverPanel" unique_id=829231186]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 200
+text = "Te atraparon"
+horizontal_alignment = 1
+
+[node name="ResultLabel" type="Label" parent="GameOverPanel" unique_id=1422435623]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_8qguk")
+theme_override_font_sizes/font_size = 80
+horizontal_alignment = 1
+
+[node name="BestLabel" type="Label" parent="GameOverPanel" unique_id=491359332]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.99884194, 0.91356033, 0.7466538, 1)
+theme_override_fonts/font = ExtResource("2_8qguk")
+theme_override_font_sizes/font_size = 80
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="GameOverPanel" unique_id=915483847]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 130
+theme_override_styles/normal = SubResource("StyleBoxTexture_el1dq")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_gmc6u")
+theme_override_styles/hover = SubResource("StyleBoxTexture_1e6lo")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_4mi7y")
+theme_override_styles/focus = SubResource("StyleBoxTexture_pkwgd")
+text = "Reintentar"
+expand_icon = true
+
+[node name="GameOverMenuButton" type="Button" parent="GameOverPanel" unique_id=1354352772]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 130
+theme_override_styles/normal = SubResource("StyleBoxTexture_we3sy")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/hover = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/focus = SubResource("StyleBoxTexture_otr3d")
+text = "Menu Principal"
+expand_icon = true
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=739937155]
+offset_left = 42.0
+offset_top = 144.0
+offset_right = 82.0
+offset_bottom = 214.0
+theme_override_fonts/font = ExtResource("2_8qguk")
+theme_override_font_sizes/font_size = 64
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1402518492]
+visible = false
+z_index = -2
+offset_left = 1.0
+offset_top = 12.0
+offset_right = 463.0
+offset_bottom = 242.0
+texture = ExtResource("5_136eg")
+expand_mode = 1
+
+[node name="ChefWarning" type="Label" parent="." unique_id=1755360622]
+offset_left = 227.0
+offset_top = 275.0
+offset_right = 862.0
+offset_bottom = 328.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_8qguk")
+theme_override_font_sizes/font_size = 44
+text = "¡el Chef te pisa los talones!"
+
+[node name="PowerUpLabel" type="Label" parent="." unique_id=1323713415]
+offset_left = 40.0
+offset_top = 280.0
+offset_right = 80.0
+offset_bottom = 303.0
+theme_override_fonts/font = ExtResource("2_8qguk")
+theme_override_font_sizes/font_size = 44
+
+[node name="PauseButton" type="Button" parent="." unique_id=277336571]
+anchors_preset = -1
+anchor_left = 0.92600006
+anchor_right = 1.0
+anchor_bottom = 0.05
+offset_left = -29.080078
+offset_top = 6.0
+offset_right = -14.0
+offset_bottom = 6.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxTexture_8ekit")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_8ekit")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8ekit")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_8ekit")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_8ekit")
+theme_override_styles/focus = SubResource("StyleBoxTexture_8ekit")
+
+[node name="PausePanel" type="VBoxContainer" parent="." unique_id=792309773]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -291.0
+offset_top = -602.0
+offset_right = 291.0
+offset_bottom = 501.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+
+[node name="PauseTitle" type="Label" parent="PausePanel" unique_id=353479433]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 400
+text = "PAUSA"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PausePanel" unique_id=1664837741]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/normal = SubResource("StyleBoxTexture_27rlx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_27rlx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_27rlx")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_27rlx")
+theme_override_styles/focus = SubResource("StyleBoxTexture_27rlx")
+text = "Continuar"
+expand_icon = true
+
+[node name="RestartButton" type="Button" parent="PausePanel" unique_id=578177473]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.0035191588, 0.0035191712, 0.0035191642, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/normal = SubResource("StyleBoxTexture_7yoph")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_qmm8d")
+theme_override_styles/hover = SubResource("StyleBoxTexture_qmm8d")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_qmm8d")
+theme_override_styles/focus = SubResource("StyleBoxTexture_qmm8d")
+text = " Reiniciar"
+expand_icon = true
+
+[node name="SettingsButton" type="Button" parent="PausePanel" unique_id=1925618553]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 150
+theme_override_styles/normal = SubResource("StyleBoxTexture_t0png")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_b6swc")
+theme_override_styles/hover = SubResource("StyleBoxTexture_b6swc")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_b6swc")
+theme_override_styles/focus = SubResource("StyleBoxTexture_b6swc")
+text = " Ajustes"
+expand_icon = true
+
+[node name="MainMenuButton" type="Button" parent="PausePanel" unique_id=967278406]
+custom_minimum_size = Vector2(50, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_bo48s")
+theme_override_font_sizes/font_size = 130
+theme_override_styles/normal = SubResource("StyleBoxTexture_vuvg6")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/hover = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_otr3d")
+theme_override_styles/focus = SubResource("StyleBoxTexture_otr3d")
+text = "   Menu Principal"
+expand_icon = true
+
+[node name="SettingsMenu" parent="." unique_id=437439687 instance=ExtResource("2_hqnrr")]
+visible = false
+
+[node name="ZoneLabel" type="Label" parent="." unique_id=869263214]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 450.0
+offset_bottom = 546.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("2_8qguk")
+theme_override_font_sizes/font_size = 70
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="IconoSushi" type="Sprite2D" parent="." unique_id=316906777]
+position = Vector2(65.999985, 73)
+scale = Vector2(0.21875, 0.2109375)
+texture = ExtResource("2_mj13f")

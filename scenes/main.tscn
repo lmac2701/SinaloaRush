@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://cyjmg4ex3gnaf"]
+
+[ext_resource type="PackedScene" uid="uid://dx7gaifk030md" path="res://scenes/player/player.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://cwi5dhd1fjnja" path="res://scripts/camera_3d.gd" id="1_sugp2"]
+[ext_resource type="Script" uid="uid://kxv0v2m51wnx" path="res://scripts/player.gd" id="3_jyhfs"]
+[ext_resource type="Script" uid="uid://difpttt01kj3t" path="res://scripts/track_manager.gd" id="4_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://d5xmgpkvgl4l" path="res://scenes/world/track_segment.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://bsbsbrql2x45f" path="res://scenes/ui/hud.tscn" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://2sjxpugdg7ao" path="res://scenes/enemies/chef.tscn" id="7_o6xl0"]
+[ext_resource type="Script" uid="uid://ceiqyp3kk1tv" path="res://scripts/decor_manager.gd" id="8_eb6dy"]
+[ext_resource type="PackedScene" uid="uid://bi5yl4lhjt76v" path="res://assets/models/Carretera/BienvenidoSinaloa.glb" id="9_trceg"]
+[ext_resource type="PackedScene" uid="uid://van7iio8rru2" path="res://assets/models/Carretera/MazatlanLetrero.glb" id="10_a8y0u"]
+[ext_resource type="PackedScene" uid="uid://dytr6r6or88q5" path="res://assets/models/Carretera/señalAlto.glb" id="11_jkv2x"]
+[ext_resource type="PackedScene" uid="uid://bp1f7dyn2abbo" path="res://assets/models/Mazatlán/palmera.glb" id="12_jbj1t"]
+[ext_resource type="PackedScene" uid="uid://cxwsbb04tps3r" path="res://assets/models/Mazatlán/Caseta.glb" id="13_jbj1t"]
+[ext_resource type="Script" uid="uid://boybo633ppjdh" path="res://scripts/zone_manager.gd" id="13_trceg"]
+[ext_resource type="Script" uid="uid://dhdfnsh5umuwi" path="res://scripts/backdrop.gd" id="14_a8y0u"]
+[ext_resource type="PackedScene" uid="uid://ct4h6dxmrnseq" path="res://assets/models/Mazatlán/PiedrasMusgo.glb" id="14_muem4"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_iun3i"]
+sky_top_color = Color(0.2901961, 0.5647059, 0.8509804, 1)
+sky_horizon_color = Color(0.77254903, 0.8627451, 0.9254902, 1)
+ground_bottom_color = Color(0.41960785, 0.56078434, 0.3529412, 1)
+ground_horizon_color = Color(0.77254903, 0.8627451, 0.9254902, 1)
+
+[sub_resource type="Sky" id="Sky_tiodu"]
+sky_material = SubResource("ProceduralSkyMaterial_iun3i")
+
+[sub_resource type="Environment" id="Environment_0ayej"]
+background_mode = 2
+sky = SubResource("Sky_tiodu")
+ambient_light_source = 3
+fog_light_color = Color(0.77254903, 0.8627451, 0.9254902, 1)
+
+[node name="main" type="Node3D" unique_id=1033060857]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2043043035]
+transform = Transform3D(0.8660254, 0.38302222, -0.32139382, 0, 0.64278764, 0.76604444, 0.5, -0.66341394, 0.5566704, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=960482337]
+environment = SubResource("Environment_0ayej")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1203363130 node_paths=PackedStringArray("target")]
+transform = Transform3D(1, 0, 0, 0, 0.9396926, 0.34202012, 0, -0.34202012, 0.9396926, 0, 4, 6)
+keep_aspect = 0
+script = ExtResource("1_sugp2")
+target = NodePath("../player")
+
+[node name="player" parent="." unique_id=64403835 instance=ExtResource("1_o5qli")]
+script = ExtResource("3_jyhfs")
+
+[node name="TrackManager" type="Node3D" parent="." unique_id=1151748567 node_paths=PackedStringArray("player")]
+script = ExtResource("4_jyhfs")
+segment_scene = ExtResource("5_tbgi4")
+player = NodePath("../player")
+
+[node name="HUD" parent="." unique_id=208792864 instance=ExtResource("6_tefeu")]
+
+[node name="Chef" parent="." unique_id=235818177 node_paths=PackedStringArray("player") instance=ExtResource("7_o6xl0")]
+player = NodePath("../player")
+
+[node name="DecorManager" type="Node3D" parent="." unique_id=153931098 node_paths=PackedStringArray("player")]
+script = ExtResource("8_eb6dy")
+player = NodePath("../player")
+arch_scene = ExtResource("9_trceg")
+mazatlan_sign_scene = ExtResource("10_a8y0u")
+stop_sign_scene = ExtResource("11_jkv2x")
+palm_scene = ExtResource("12_jbj1t")
+toll_scene = ExtResource("13_jbj1t")
+rocks_scene = ExtResource("14_muem4")
+
+[node name="ZoneManager" type="Node" parent="." unique_id=1809619373]
+script = ExtResource("13_trceg")
+
+[node name="Backdrop" type="Node3D" parent="." unique_id=822485151]
+script = ExtResource("14_a8y0u")

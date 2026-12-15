@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dejaxc4ye21jk"]
+
+[ext_resource type="Shader" uid="uid://d2lbs4ihsyipc" path="res://assets/Particulas/tenedor/tenedor/aura_rayos.gdshader" id="1_sg3v7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ocnln"]
+render_priority = 0
+shader = ExtResource("1_sg3v7")
+shader_parameter/color_centro = Color(1, 0.8235294, 0.3019608, 1)
+shader_parameter/color_borde = Color(1, 0.6, 0, 1)
+shader_parameter/rayos = 14
+shader_parameter/velocidad = 0.1
+shader_parameter/grosor = 0.50000002212006
+shader_parameter/suavidad = 0.02000000095
+shader_parameter/caida = 1.0
+shader_parameter/halo = 0.738000035055
+shader_parameter/intensidad = 1.5
+shader_parameter/retroceso = 0.8
+shader_parameter/hueco = 0.25
+
+[sub_resource type="QuadMesh" id="QuadMesh_bk7jt"]
+size = Vector2(3, 3)
+
+[node name="Aura_Tenedor" type="Node3D" unique_id=832354870]
+
+[node name="Rayos" type="MeshInstance3D" parent="." unique_id=1034423297]
+material_override = SubResource("ShaderMaterial_ocnln")
+mesh = SubResource("QuadMesh_bk7jt")

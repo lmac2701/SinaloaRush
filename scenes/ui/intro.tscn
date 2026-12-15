@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c3anejr1o0cdj"]
+
+[ext_resource type="Script" uid="uid://cq1c1e6dum7gy" path="res://scripts/intro.gd" id="1_i2slu"]
+[ext_resource type="Texture2D" uid="uid://cb7tdwvebhnok" path="res://assets/textures/LogoEmpresa.png" id="1_i8df0"]
+
+[node name="Intro" type="Control" unique_id=1393630660]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i2slu")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1194267110]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="TeamImage" type="TextureRect" parent="." unique_id=1030479153]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_i8df0")
+expand_mode = 1
+stretch_mode = 5
